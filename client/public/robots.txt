@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /vendor/
+Disallow: /admin/
+Disallow: /checkout
+Disallow: /cart
+
+# Sitemap
+Sitemap: https://yourdomain.com/api/sitemap.xml
+
+# Crawl-delay (optional)
+Crawl-delay: 1
+
